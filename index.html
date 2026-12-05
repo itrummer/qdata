@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Q-Data 2026 Workshop</title>
+    <title>Q-Data 2027 Workshop</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -76,53 +76,12 @@
         color: #adb5bd;
         padding: 2rem 0;
       }
-      #schedule .schedule-table {
-        --schedule-accent: #031633;
-      }
-      #schedule .schedule-session__header td {
-        background: rgba(3, 22, 51, 0.08);
-        border-top: 2px solid var(--schedule-accent);
-        font-weight: 600;
-      }
-      #schedule .schedule-session .schedule-item td:first-child {
-        color: var(--bs-secondary-color);
-        font-size: 0.875rem;
-      }
-      #schedule .schedule-session .schedule-item:nth-child(even) td {
-        background-color: rgba(0, 0, 0, 0.03);
-      }
-      #schedule .schedule-item__type {
-        margin-right: 0.35rem;
-        vertical-align: 0.12em;
-      }
-      #schedule .schedule-item__title {
-        display: inline;
-        font-weight: 500;
-      }
-      #schedule .schedule-item__speakers {
-        display: block;
-        margin-top: 0.2rem;
-        font-size: 0.95rem;
-        color: var(--bs-secondary-color);
-      }
-      #schedule .schedule-break__cell {
-        text-align: center;
-        background: rgba(108, 117, 125, 0.12);
-        color: var(--bs-secondary-color);
-        padding: 0.75rem 1rem;
-      }
-      #schedule .schedule-break__time::after {
-        content: " · ";
-      }
-      #schedule .schedule-break__label {
-        font-style: italic;
-      }
     </style>
   </head>
   <body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
     <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
       <div class="container">
-        <a class="navbar-brand fw-semibold" href="#top">Q-Data 2026</a>
+        <a class="navbar-brand fw-semibold" href="#top">Q-Data 2027</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -140,10 +99,7 @@
               <a class="nav-link" href="#motivation">Motivation</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#schedule">Schedule</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#keynotes">Keynotes</a>
+              <a class="nav-link" href="#program">Program</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#topics">Topics</a>
@@ -170,11 +126,11 @@
         <div class="hero-background" id="hero-background" aria-hidden="true"></div>
         <div class="container hero-content">
           <p class="text-uppercase fs-6 fw-semibold text-white-50 letter-spacing hero-tagline">
-            Collocated with SIGMOD 2026
+            Collocated with SIGMOD 2027
           </p>
-          <h1 class="display-3 fw-bold mb-4">Q-Data 2026</h1>
+          <h1 class="display-3 fw-bold mb-4">Q-Data 2027</h1>
           <p class="lead mb-4">
-            The third workshop on Quantum Computing and Quantum-Inspired Technology for Data-Intensive Systems and
+            The fourth workshop on Quantum Computing and Quantum-Inspired Technology for Data-Intensive Systems and
             Applications.
           </p>
           <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
@@ -225,377 +181,25 @@
         </div>
       </section>
 
-      <section id="schedule" class="bg-light">
+      <section id="program" class="bg-light">
         <div class="container">
           <div class="row justify-content-center">
-            <div class="col-lg-10">
-              <h2 class="section-heading">Program Schedule</h2>
-              <p class="text-muted mb-4">
-                Workshop day: Sunday, May 31, 2026. All times are local to the SIGMOD venue.
-              </p>
-              <div class="table-responsive">
-                <table class="table schedule-table table-bordered align-middle mb-0">
-                  <thead class="table-dark">
-                    <tr>
-                      <th scope="col" class="text-nowrap" style="width: 11rem">Time</th>
-                      <th scope="col">Program</th>
-                    </tr>
-                  </thead>
-                  <tbody class="schedule-session" aria-label="Session 1">
-                    <tr class="schedule-session__header">
-                      <td class="text-nowrap">8:30 – 10:30 AM</td>
-                      <td>Session 1</td>
-                    </tr>
-                    <tr class="schedule-item schedule-item--keynote">
-                      <td class="schedule-item__time text-nowrap">8:30 – 9:30 AM</td>
-                      <td class="schedule-item__body">
-                        <span class="badge rounded-pill text-bg-primary schedule-item__type">Keynote</span>
-                        <span class="schedule-item__title"
-                          >Quantum Computing at Fujitsu: From Hardware to Enterprise Applications</span
-                        >
-                        <span class="schedule-item__speakers">Krishnakumar Sabapathy</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">9:30 – 9:50 AM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Quantum Index Advisors: Beyond Configuration Selection?</span
-                        >
-                        <span class="schedule-item__speakers">Manish Kesarwani and Jayant Haritsa</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">9:50 – 10:20 AM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >QuSim-Join: Provably Optimal Quadratic Speedup in Set Similarity Joins via Quantum Amplitude
-                          Estimation.</span
-                        >
-                        <span class="schedule-item__speakers">Prateek P. Kulkarni and Aakarsh Alam</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">10:20 – 10:30 AM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Scalable Hybrid Quantum-Classical Optimization for the Traveling Salesman Problem.</span
-                        >
-                        <span class="schedule-item__speakers"
-                          >Ziyue Wang, Zhiwei Ye, Gongsheng Yuan, Mengying Zhu, Jiaye Li, Guanjie Cheng, and Ling
-                          Qian</span
-                        >
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-break" aria-label="Coffee Break">
-                    <tr>
-                      <td colspan="2" class="schedule-break__cell">
-                        <span class="schedule-break__time">10:30 – 11:00 AM</span>
-                        <span class="schedule-break__label">Coffee Break</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-session" aria-label="Session 2">
-                    <tr class="schedule-session__header">
-                      <td class="text-nowrap">11:00 AM – 12:30 PM</td>
-                      <td>Session 2</td>
-                    </tr>
-                    <tr class="schedule-item schedule-item--keynote">
-                      <td class="schedule-item__time text-nowrap">11:00 AM – Noon</td>
-                      <td class="schedule-item__body">
-                        <span class="badge rounded-pill text-bg-primary schedule-item__type">Keynote</span>
-                        <span class="schedule-item__title"
-                          >Quantum Computing for Data Management – Which Problem is Worthwhile Solving?</span
-                        >
-                        <span class="schedule-item__speakers">Kurt Stockinger</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">Noon – 12:20 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Leveraging Quantum Annealing for Materialized View Selection.</span
-                        >
-                        <span class="schedule-item__speakers">Immanuel Trummer</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">12:20 – 12:30 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Quantum-Optimized Spatial Permutations: Minimizing Submatrix Rank for Block-Low-Rank
-                          Space-Filling Curves.</span
-                        >
-                        <span class="schedule-item__speakers">Amr Magdy, Yunhan Chang, and Sameh Abdulah</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-break" aria-label="Lunch">
-                    <tr>
-                      <td colspan="2" class="schedule-break__cell">
-                        <span class="schedule-break__time">12:30 – 1:30 PM</span>
-                        <span class="schedule-break__label">Lunch</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-session" aria-label="Session 3">
-                    <tr class="schedule-session__header">
-                      <td class="text-nowrap">1:30 – 3:10 PM</td>
-                      <td>Session 3</td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">1:30 – 1:40 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Quantum Annealing for Multiobjective Query Optimization.</span
-                        >
-                        <span class="schedule-item__speakers">Immanuel Trummer</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">1:40 – 2:00 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title">Quantum Hypergraph Partitioning.</span>
-                        <span class="schedule-item__speakers"
-                          >Yiran Li, Batuhan Yilmaz, Michael Silver, Zachary Vernec, and Hans-Arno Jacobsen</span
-                        >
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">2:00 – 2:30 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >A Toolbox to Understand the Physics of Quantum Data Management.</span
-                        >
-                        <span class="schedule-item__speakers">Wolfgang Mauerer and Manuel Schönberger</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">2:30 – 2:40 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Connecting Probabilistic Databases to Quantum Computing and Tensor Networks via Graphical
-                          Models.</span
-                        >
-                        <span class="schedule-item__speakers">Valter Uotila</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">2:40 – 3:10 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title"
-                          >Opportunities and Challenges for Data Quality in the Era of Quantum Computing.</span
-                        >
-                        <span class="schedule-item__speakers">Sven Groppe, Valter Uotila, and Jinghua Groppe</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-break" aria-label="Coffee Break">
-                    <tr>
-                      <td colspan="2" class="schedule-break__cell">
-                        <span class="schedule-break__time">3:10 – 3:30 PM</span>
-                        <span class="schedule-break__label">Coffee Break</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                  <tbody class="schedule-session" aria-label="Session 4">
-                    <tr class="schedule-session__header">
-                      <td class="text-nowrap">3:30 – 5:00 PM</td>
-                      <td>Session 4</td>
-                    </tr>
-                    <tr class="schedule-item schedule-item--keynote">
-                      <td class="schedule-item__time text-nowrap">3:30 – 4:30 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="badge rounded-pill text-bg-primary schedule-item__type">Keynote</span>
-                        <span class="schedule-item__title">Quantum Speed Limit and Quantum Computing</span>
-                        <span class="schedule-item__speakers">Arun K. Pati</span>
-                      </td>
-                    </tr>
-                    <tr class="schedule-item">
-                      <td class="schedule-item__time text-nowrap">4:30 – 5:00 PM</td>
-                      <td class="schedule-item__body">
-                        <span class="schedule-item__title">Final Discussion &amp; Conclusion</span>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
+            <div class="col-lg-8">
+              <h2 class="section-heading">Program</h2>
+              <div class="card tbd-card text-center">
+                <div class="card-body py-4">
+                  <p class="mb-2 fs-5">The program and keynote speakers will be announced soon.</p>
+                  <p class="mb-0 text-muted">
+                    The detailed schedule will be published after paper notifications.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="keynotes">
-        <div class="container">
-          <div class="row justify-content-center">
-            <div class="col-lg-10">
-              <h2 class="section-heading">Keynotes</h2>
-
-              <article id="keynote-sabapathy" class="card shadow-sm mb-4">
-                <div class="card-body">
-                  <div class="row g-4">
-                    <div class="col-md-3 text-center text-md-start">
-                      <img
-                        src="images/2026/speakers/KrishnakumarSabapathy.jpg"
-                        alt="Krishnakumar Sabapathy"
-                        class="img-fluid rounded"
-                        width="240"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div class="col-md-9">
-                      <h3 class="h4">
-                        Quantum Computing at Fujitsu: From Hardware to Enterprise Applications
-                      </h3>
-                      <p class="text-muted mb-1">
-                        <a href="https://www.linkedin.com/in/krishnasaba" target="_blank" rel="noreferrer"
-                          ><strong>Krishnakumar Sabapathy</strong></a
-                        >, Head of Research in Quantum, Fujitsu, India
-                      </p>
-                      <p class="small text-muted mb-0">Keynote 1 · 8:30 – 9:30 AM</p>
-
-                      <h4 class="h5 mt-4">Abstract</h4>
-                      <p class="mb-0">
-                        I will give a brief overview about the quantum computing activities at Fujitsu that covers
-                        aspects of the hardware development, software/platform, and applications. Taken together, it
-                        gives an overview of where the field is heading along with guidance to understand timelines to
-                        quantum utility in some practical applications.
-                      </p>
-
-                      <h4 class="h5 mt-4">Biography</h4>
-                      <p class="mb-0">
-                        Krishnakumar Sabapathy is a quantum information scientist with over a decade of post-PhD research
-                        experience across academia and industry in India, Europe, and Canada. He specializes in building
-                        practical R&amp;D solutions across the quantum technology stack, spanning quantum algorithms,
-                        applications, and software. He is currently focused on enabling enterprise and research users to
-                        harness quantum hardware effectively. He has also contributed to areas like photonic quantum
-                        computing, fault tolerant architectures, and quantum communication.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article id="keynote-stockinger" class="card shadow-sm mb-4">
-                <div class="card-body">
-                  <div class="row g-4">
-                    <div class="col-md-3 text-center text-md-start">
-                      <img
-                        src="images/2026/speakers/KurtStockinger.jpeg"
-                        alt="Kurt Stockinger"
-                        class="img-fluid rounded"
-                        width="240"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div class="col-md-9">
-                      <h3 class="h4">
-                        Quantum Computing for Data Management – Which Problem is Worthwhile Solving?
-                      </h3>
-                      <p class="text-muted mb-1">
-                        <a href="https://www.zhaw.ch/en/about-us/person/stog/" target="_blank" rel="noreferrer"
-                          ><strong>Kurt Stockinger</strong></a
-                        >, Zurich University of Applied Sciences, Switzerland
-                      </p>
-                      <p class="small text-muted mb-0">Keynote 2 · 11:00 AM – Noon</p>
-
-                      <h4 class="h5 mt-4">Abstract</h4>
-                      <p>
-                        Quantum computing is widely seen as a potential game changer for computationally hard
-                        problems, and data management—particularly query optimization—has emerged as a prominent
-                        candidate. However, demonstrating quantum advantage is not easy since current approaches
-                        typically cover small problems and are often only evaluated on quantum simulators. When executed
-                        on real quantum devices, these quantum benefits are not so clear anymore and sometimes
-                        completely vanish.
-                      </p>
-                      <p>
-                        In this talk we start with an overview of current trends in quantum computing for database
-                        systems. Next, we highlight pitfalls of classical machine learning for query optimization. Based
-                        on these findings, we provide lessons learned for tackling the even harder problem of
-                        demonstrating quantum advantage with quantum machine learning. Finally, we discuss major data
-                        management problems that are worthwhile solving using quantum computing with promising results
-                        both on quantum simulators as well as on real quantum hardware.
-                      </p>
-
-                      <h4 class="h5 mt-4">Biography</h4>
-                      <p class="mb-0">
-                        Prof. Dr. Kurt Stockinger is Professor of Computer Science, Director of Studies in Data Science,
-                        and Head of the Intelligent Information Systems Group at Zurich University of Applied Sciences,
-                        Switzerland. He is also affiliated with University of Zurich, Switzerland. Kurt Stockinger's
-                        research interests are at the intersection of information systems, natural language processing
-                        and machine learning as well as quantum computing. Previously Kurt Stockinger was (1) a visiting
-                        scholar at University of Washington in Seattle, Washington, USA, (2) he worked at Credit Suisse
-                        in Zurich, Switzerland, (3) at Lawrence Berkeley National Laboratory in Berkeley, California,
-                        USA, (4) at California Institute of Technology in Pasadena, California, USA, (5) as well as at
-                        CERN in Geneva, Switzerland. He holds a Ph.D. in computer science from University of Vienna,
-                        Austria under supervision of CERN, Switzerland. He loves tackling problems entangled between
-                        computer science and physics.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-
-              <article id="keynote-pati" class="card shadow-sm mb-4">
-                <div class="card-body">
-                  <div class="row g-4">
-                    <div class="col-md-3 text-center text-md-start">
-                      <img
-                        src="images/2026/speakers/ArunKPati.jpg"
-                        alt="Arun K. Pati"
-                        class="img-fluid rounded"
-                        width="240"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div class="col-md-9">
-                      <h3 class="h4">Quantum Speed Limit and Quantum Computing</h3>
-                      <p class="text-muted mb-1">
-                        <a href="https://en.wikipedia.org/wiki/Arun_K._Pati" target="_blank" rel="noreferrer"
-                          ><strong>Arun K. Pati</strong></a
-                        >
-                      </p>
-                      <p class="small text-muted mb-0">Keynote 3 · 3:30 – 4:30 PM</p>
-
-                      <h4 class="h5 mt-4">Abstract</h4>
-                      <p class="mb-0">
-                        The quantum speed limit sets the fundamental bound on how fast a quantum system can evolve
-                        between the initial and the final states. This limit, arising from the time-energy uncertainty
-                        relation, plays a crucial role in quantum computing by determining the ultimate rate of
-                        information processing, realizing time-optimal control and enhancing the performance of quantum
-                        computers. In this talk, I will give a brief introduction to QSL and illustrate how to obtain
-                        the quadratic speed up in Grover's algorithm using the quantum speed limit.
-                      </p>
-
-                      <h4 class="h5 mt-4">Biography</h4>
-                      <p>
-                        Prof. Arun K. Pati has made many pioneering contributions in the area of Quantum Computation
-                        and Quantum Information. He has been working in the area of Quantum Science, Quantum
-                        computing and Quantum information over the last 35 years. His seminal contributions include the
-                        No-Deletion theorem, No-Hiding theorem, No-Masking theorem, Remote State Preparation, and
-                        Stronger Uncertainty Relations. His research papers have been featured in Nature, Science,
-                        Scientific American and Nature Asia.
-                      </p>
-                      <p class="mb-0">
-                        For his original and creative contributions he has received many awards, including the Indian
-                        Physical Society Award for Young Scientists, Kolkata (1996), Indian Physics Association Award
-                        for Young Physicist of the Year, Mumbai (2000), Samanta Chandra Sekhar Award for the year 2009
-                        from the Orissa Science Academy, India and the Distinguished Alumni award from Berhampur
-                        University Odisha. He is an elected Fellow of the Indian Academy of Science, Bangalore and also
-                        Fellow of the National Academy of Science, Allahabad. He was a J C Bose National Fellow in 2019.
-                        He also figures in the list of World's Famous Quantum Information scientists.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="topics" class="bg-light">
+      <section id="topics">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -637,28 +241,24 @@
         </div>
       </section>
 
-      <section id="dates">
+      <section id="dates" class="bg-light">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-lg-8">
               <h2 class="section-heading">Important Dates</h2>
               <p>All deadlines are 11:59 PM Pacific Time:</p>
               <ul class="list-unstyled fs-5">
-                <li>
-                  <strong>Submissions:</strong> March 30, 2026 <s>March 20, 2026 </s>
-                </li>
-                <li>
-                  <strong>Notifications:</strong> April 10, 2026 <s>April 4, 2026</s>
-                </li>
-                <li><strong>Camera-Ready:</strong> May 7, 2026 <s>May 1, 2026</s></li>
-                <li><strong>Workshop Date:</strong> May 31, 2026</li>
+                <li><strong>Submissions:</strong> April 23, 2027</li>
+                <li><strong>Notifications:</strong> May 2, 2027</li>
+                <li><strong>Camera-Ready:</strong> May 25, 2027</li>
+                <li><strong>Workshop Date:</strong> June 13, 2027</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="submission" class="bg-light">
+      <section id="submission">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -668,7 +268,7 @@
                 <a href="https://www.acm.org/publications/proceedings-template" target="_blank" rel="noreferrer">
                   ACM Primary Article Template</a>
                 (for Latex users, use the "sigconf" template) and submitted using EasyChair
-                <a href="https://easychair.org/conferences/?conf=qdata2026" target="_blank" rel="noreferrer">
+                <a href="https://easychair.org/conferences/?conf=qdata2027" target="_blank" rel="noreferrer">
                   here</a>.
                 Authors are responsible for entering all conflicts of interest according to the
                 <a href="https://www.acm.org/publications/policies/conflict-of-interest" target="_blank" rel="noreferrer">
@@ -716,7 +316,7 @@
         </div>
       </section>
 
-      <section id="organization">
+      <section id="organization" class="bg-light">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-lg-8">
@@ -735,30 +335,19 @@
                 <li><a href="https://lfdr.de/" target="_blank" rel="noreferrer">Wolfgang Mauerer</a> (Technical University of Applied Sciences Regensburg, Germany)</li>
               </ul>
               <h3 class="h4 mt-4">Program Committee</h3>
-              <ul class="list-unstyled">
-                <li><a href="http://www.cs.ucr.edu/~amr/" target="_blank" rel="noreferrer">Amr	Magdy</a> (UC Riverside, USA)</li>
-                <li><a href="https://zbjob.github.io/" target="_blank" rel="noreferrer">Bo Zhao</a> (Aalto University, Finland)</li>
-                <li><a href="https://www.linkedin.com/in/federico-spedalieri-06b9ba5/" target="_blank" rel="noreferrer">Federico Spedalieri</a> (Capital One, USA)</li>
-                <li><a href="https://person.zju.edu.cn/en/NB22089" target="_blank" rel="noreferrer">Gongsheng Yuan</a> (Zhejiang University, China)</li>
-                <li><a href="https://www.b-tu.de/en/database-and-information-systems/team/professor" target="_blank" rel="noreferrer">Ingo Schmitt</a> (Technical University Cottbus, Germany)</li>
-                <li><a href="https://www.iaas.uni-stuttgart.de/en/institute/team/Barzen/" target="_blank" rel="noreferrer">Johanna Barzen</a> (University of Stuttgart, Germany)</li>
-                <li><a href="https://www.zhaw.ch/en/about-us/person/stog" target="_blank" rel="noreferrer">Kurt Stockinger</a> (Zurich University of Applied Sciences, Switzerland)</li>
-                <li><a href="https://www.lfdr.de/People/schoenberger/" target="_blank" rel="noreferrer">Manuel Schönberger</a> (Technical University of Applied Sciences Regensburg, Germany)</li>
-                <li><a href="https://www.sebastianfeld.de/" target="_blank" rel="noreferrer">Sebastian Feld</a> (TU Delft, Netherlands)</li>
-                <li><a href="https://www.cs.columbia.edu/~stuartah/" target="_blank" rel="noreferrer">Stuart Hadfield</a> (Quantum AI Lab at NASA Ames Research Center, USA)</li>
-                <li><a href="https://valteruo.github.io/" target="_blank" rel="noreferrer">Valter Uotila</a> (University of Helsinki, Finland)</li>
-              </ul>
+              <p>The program committee will be announced soon.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="prior" class="bg-light">
+      <section id="prior">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-lg-6">
               <h2 class="section-heading">Prior Instances</h2>
               <ul class="list-unstyled">
+                <li><a href="https://itrummer.github.io/qdata/qdata26.html" target="_blank" rel="noreferrer">2026</a></li>
                 <li><a href="https://itrummer.github.io/qdata/qdata25.html" target="_blank" rel="noreferrer">2025</a></li>
                 <li><a href="https://itrummer.github.io/qdata/qdata24.html" target="_blank" rel="noreferrer">2024</a></li>
               </ul>
@@ -770,8 +359,8 @@
 
     <footer>
       <div class="container text-center">
-        <p class="mb-1">Q-Data 2026 Workshop</p>
-        <p class="mb-0">Collocated with SIGMOD 2026</p>
+        <p class="mb-1">Q-Data 2027 Workshop</p>
+        <p class="mb-0">Collocated with SIGMOD 2027</p>
       </div>
     </footer>
 
